@@ -1,0 +1,9 @@
+[project]
+name = "aml-compliance-3way-audit-sql"
+version = "1.0.0"
+description = "Sanitized 3-way AML/CDD compliance audit SQL & Python profiler proof-of-work."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
