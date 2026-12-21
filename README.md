@@ -1,5 +1,9 @@
 # AML / CDD Compliance 3-Way Audit SQL & Profiler
 
+[![CI - AML Compliance 3-Way Audit](https://github.com/mahalleojas-gif/aml-compliance-3way-audit-sql/actions/workflows/ci.yml/badge.svg)](https://github.com/mahalleojas-gif/aml-compliance-3way-audit-sql/actions/workflows/ci.yml)
+![Synthetic Data](https://img.shields.io/badge/data-100%25%20synthetic-0d9488)
+![Python](https://img.shields.io/badge/python-3.11%2B-3b6cf0)
+
 **Pillar 4 — BFSI Domain & Regulatory Assurance** | Parameterized Spark SQL, PostgreSQL & Python audit suite verifying end-to-end 3-way reconciliation across **Silver ODS**, **Gold Compliance Marts**, and an **External Compliance PostgreSQL RDS**.
 
 > **Confidentiality Notice:** All schemas, table names, customer IDs, liability amounts, and rules are **100% synthetic mock data**. Zero proprietary employer or compliance-vendor data is included.
@@ -29,4 +33,4 @@ pytest -v
 ```
 
 ---
-*Built by **Ojas Mahalle** — Senior Data QA & ETL Automation Engineer*
+*Built by **Ojas Mahalle** — Data QA & ETL Automation Engineer*
